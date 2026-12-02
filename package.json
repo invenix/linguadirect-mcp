@@ -1,0 +1,50 @@
+{
+  "name": "@linguadirect/mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for the lingua.direct API v2 (live speech, text, audio/video subtitles, event broadcasts, and meeting interpreter bots across 300+ languages).",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "linguadirect-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test dist/client.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "linguadirect",
+    "translation",
+    "speech-to-speech",
+    "transcription",
+    "tts",
+    "subtitles",
+    "meetings",
+    "broadcast"
+  ],
+  "homepage": "https://lingua.direct/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/invenix/linguadirect-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
