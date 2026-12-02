@@ -44,7 +44,7 @@ function fail(err: unknown) {
 
 server.tool(
   'translate_text',
-  'Translate one text string or a batch of up to 50 strings across 300+ languages using lingua.direct API v2.',
+  'Translate one text string or a batch of up to 50 strings across 277 languages using lingua.direct API v2.',
   {
     text: z.string().optional().describe('Single text to translate (use either text or texts).'),
     texts: z.array(z.string()).max(50).optional().describe('Batch of up to 50 texts to translate (max 20,000 total chars).'),
@@ -345,7 +345,7 @@ server.tool(
 
 server.tool(
   'list_languages',
-  'List supported lingua.direct languages and their STT, translate, and TTS capabilities (300+ languages).',
+  'List supported lingua.direct languages and their STT, translate, and TTS capabilities.',
   {
     search: z.string().optional().describe('Optional filter by language code or name (e.g. "dutch" or "ar").'),
   },

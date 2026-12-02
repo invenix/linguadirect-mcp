@@ -3,7 +3,7 @@
 Official Model Context Protocol (MCP) server for the [lingua.direct API v2](https://lingua.direct/developers).
 
 Give Claude Desktop, Cursor, Claude Code, VS Code, or any MCP-compatible client direct access to:
-- **Text translation & batch translation** across 300+ languages
+- **Text translation & batch translation** across 277 languages
 - **Natural Text-to-Speech (MP3)** saved straight to disk or returned as base64
 - **Audio clip transcription & speech translation**
 - **Async audio & video translation jobs** (up to 1 GB / 6 hours) with **SRT / VTT subtitle export**

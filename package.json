@@ -1,7 +1,7 @@
 {
   "name": "@linguadirect/mcp-server",
   "version": "1.0.0",
-  "description": "MCP server for the lingua.direct API v2 (live speech, text, audio/video subtitles, event broadcasts, and meeting interpreter bots across 300+ languages).",
+  "description": "MCP server for the lingua.direct API v2 (live speech, text, audio/video subtitles, event broadcasts, and meeting interpreter bots across 277 languages).",
   "license": "MIT",
   "type": "module",
   "main": "dist/index.js",
